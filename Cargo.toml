@@ -1,0 +1,12 @@
+[package]
+name = "rustermc"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "Rust host for Paper 1.20.4"
+
+[dependencies]
+anyhow = "1"
+jni = { version = "0.21.1", features = ["invocation"] }
+sha2 = "0.10"
+ureq = "2"

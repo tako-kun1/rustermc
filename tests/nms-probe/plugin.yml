@@ -1,0 +1,4 @@
+name: NmsProbe
+version: 1.0.0
+main: probe.NmsProbe
+api-version: '1.20'
